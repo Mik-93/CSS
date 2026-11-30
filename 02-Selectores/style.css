@@ -1,0 +1,157 @@
+/* 
+
+    Sintaxis de CSS 
+
+    Cosnta de 3 elementos:
+    - Selector
+    - Llaves 
+    - porpiedad
+    - valor
+
+    Selector {
+        propiedad: valor;
+        ...
+
+    }
+    - Selector: Elemento al que se le aplica un estilo 
+    - Propiedad: Lacaracteriscitca que se define en este elemento(color, tamaño de letra, posición,|borde, color de borde, redondez de bordae, etc) 
+    - Valor: Estiloq ue se aplica a la propiedad (rojo, 24px, 10px, 5px, 50%, etc)
+
+IMPORTANTE: El conjjunto de esots 3 elementos se le conoce como "REGLA DE CSS"  
+
+*/
+
+body {
+    Background-color: olive;
+    color: #e9b0ff;
+    border: solid 3px beige;
+}
+
+h1{
+
+    color: orange;
+    font-size: 93px;
+
+
+}
+
+
+/* 
+
+Selectores básicos
+
+- Selector universal: Selecciona todos los elementos de html y se representa con un asterisco (*)
+    Usualmente se utiliza para resetear los estilos de todos los elementos de html, ya que cada navegador tiene sus propios estilos por defecto.
+- Selector de elemento= Este seleccioina un tipo de leemento de htmlm suplemente con su nombre.}
+
+Shorthands (border: 24px blue) ayudan a agilizar el trabajo0 y los elemento salmacenados tienen un máximo de 3; Seseparan solo por un esapcio 
+
+-  Selector
+
+*/
+*{
+
+ /* border: solid 1px purple;  */
+
+}
+
+/* 
+
+- Selectores de clase y ID: Estos selectores seleccionan los elementos de html que tienen definida una clase o un id en sus atributos.
+
+cuando se usan estos selectores en css, se debe colocar un punto (.) antes del nombre de la clase y un numeral (#) antes del nombre del id.
+
+clase: se usa la notacion de punto : .nombre-clase
+id: se usa la notacion de numeral: #nombreId
+
+*/
+
+.Frases{
+    background-color: teal;
+}
+
+#frase-matona{
+    color: orange;
+}
+
+.texto{
+background-color: rgb(31, 167, 167);
+font-family: courier, monospace;
+
+}
+
+
+#frase-1{
+    color: purple;
+}
+#frase-2{
+    color: blue;
+}
+#frase-3{
+    color: yellow;
+}
+
+/* 
+
+Selectores combinados: 
+    Dependientes: Seleccionan elementos dentro de otros elementos
+
+   " selector selector-interno{
+        propiedad: valor;
+    }"
+*/
+
+body .Galería{
+    background-color: purple;
+    color: wheat;
+}
+
+.Galería .Monstruos{    
+    background-color: #e9b0ff;
+    color: purple;
+    font-family: monospace;
+}
+
+/* 
+
+Hijos directos:
+    Seleccionan los elementos que son hijos directos de un elemento padre
+
+        "Selector > Selector-hijo"
+
+*/
+
+
+.Monstruos > li {
+    border: 1px dashed orange;
+    text-align: center;
+}
+
+/* 
+Elemento adyacente
+    Selecciona al primer elemento inmediato desúes de otro elemento. Es decir, su hermano inmediato.
+
+    "elemento + elemento adyacente"
+*/
+
+
+.m1 + li {
+    font-size: 2rem;
+    color: blue;
+    font-family: monospace;
+}
+
+
+/* 
+Hermanos general
+    Selecciona todos los hemanros de un elemento
+
+    "Elemento ~ elementoHermano {
+    ...
+    }"
+*/
+
+.m1 ~ li{
+    font-family: Helvetica, sans-serif ;
+    text-decoration: dotted;
+}
