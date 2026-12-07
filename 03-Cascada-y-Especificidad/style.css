@@ -1,0 +1,76 @@
+/*
+
+CAscada y Especificidad 
+
+Estos dos conceptos se refieren a como el navegador decide aplicar los estilos de CSS
+
+CASCADA: se refiere a el orden de las reglas de CSS. 
+
+ESPECIFICIDAD: se refiere a el valor de las reglas de CSS.
+
+
+
+1. Cascada
+CSS CAscade Style Sheets (Hojas de Estilo en Cascada)
+
+Si un selector se repite a lo larfo del código, va a aplicar la úlitma regla declarada, es decir, la que se encuentra más abajo en el código.
+
+*/
+
+
+body {
+    background-color: rgb(100, 69, 31);
+}
+
+
+.title {
+    color: red;
+}
+
+
+
+h1 {
+    color: lightblue!important; 
+    font-size: 12px;   
+    
+    /* 
+    
+    
+    Procurar NO usar "!imprtant", ya que puede arruinar la manera en la que se visualiza el código y se pierde el orden/control.
+    
+    
+    Solo ocuparlo como recurso de emergencia
+    
+    */
+}
+
+
+h1{
+    color: Green;
+}
+
+/* 
+
+2. ESPECIFICIDAD:
+
+El valor de importancia de los selectores. Se aplicarán del menos importante al más importante.
+
+
+Los selectores de elemento/básicos  👉 valen     1 punto.  Ejemplo: h1, p, div, etc.
+Los selectores de clase             👉 valen    10 puntos. Ejemplo: .clase, .clase1, .clase2, etc.
+Los selectores de ID                👉 valen   100 puntos. Ejemplo: #id, #id1, #id2, etc.
+Los estilos en línea                👉 valen  1000 puntos. Ejemplo: style="color: red;"
+!important                          👉 valen 10000 puntos. Es el más imprtante y vale como todo. Ejemplo: color: red !important;
+
+*/
+
+.title {
+    color: lime;
+}
+
+
+#title {
+    color: yellow;
+}
+
+/* Los estilos en linea se aplican cuando realizamos interfaces interactivas para que la interfáz reaccione en tiempo real. No se aplican cuando la interfaz es estática. */
